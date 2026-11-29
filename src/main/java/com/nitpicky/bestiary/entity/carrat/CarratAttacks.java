@@ -107,7 +107,7 @@ public final class CarratAttacks {
                                 CombatUtil.halt(m);
                                 CombatUtil.dirt(m, 4, 0.35, 0.15);
                                 return false;
-                            }).invulnerable(),
+                            }).asInvulnerable(),
                     // tunnels after the target: only a trail of dirt shows where it is
                     Phase.active("tunnel", Carrat.DRILL_TRAVEL, () -> 40, null,
                             (m, t, c, i) -> {
@@ -115,7 +115,7 @@ public final class CarratAttacks {
                                 CombatUtil.dirt(m, 3, 0.25, 0.05);
                                 if (i % 8 == 0) m.playSound(SoundEvents.ROOTED_DIRT_HIT, 0.6f, 0.8f);
                                 return m.distanceTo(t) < 1.2f;
-                            }).invulnerable(),
+                            }).asInvulnerable(),
                     // stops and rumbles: the telegraph
                     Phase.active("rumble", Carrat.DRILL_RUMBLE, () -> telegraph(14),
                             (m, t, c) -> CombatUtil.halt(m),
@@ -123,7 +123,7 @@ public final class CarratAttacks {
                                 CombatUtil.dirt(m, 2 + i / 2, 0.3 + i * 0.02, 0.1 + i * 0.01);
                                 if (i % 4 == 0) m.playSound(SoundEvents.ROOTED_DIRT_HIT, 0.8f, 0.6f + i * 0.04f);
                                 return false;
-                            }).invulnerable(),
+                            }).asInvulnerable(),
                     // bursts straight up, nose first, still spinning
                     Phase.active("erupt", Carrat.DRILL_ERUPT, () -> 8,
                             (m, t, c) -> {

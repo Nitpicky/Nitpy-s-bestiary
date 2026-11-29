@@ -40,7 +40,7 @@ public record Phase(String name, int action, Kind kind, IntSupplier ticks, boole
     }
 
     /** Same phase, but the creature can't be hurt during it (underground, etc.). */
-    public Phase invulnerable() {
+    public Phase asInvulnerable() {
         return new Phase(name, action, kind, ticks, true, onStart, onTick);
     }
 }
