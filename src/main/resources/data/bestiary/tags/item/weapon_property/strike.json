@@ -1,0 +1,4 @@
+{
+  "replace": false,
+  "values": ["minecraft:mace", "#minecraft:pickaxes", "#minecraft:shovels", "#minecraft:hoes"]
+}

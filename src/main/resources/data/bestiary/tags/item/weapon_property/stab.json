@@ -1,0 +1,4 @@
+{
+  "replace": false,
+  "values": ["minecraft:trident", { "id": "combatoverhaul:spear", "required": false }]
+}
